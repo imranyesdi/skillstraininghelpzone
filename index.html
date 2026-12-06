@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Skill Training Help Zone — বাংলাদেশের বিভিন্ন ফ্রি ও পেইড স্কিল ট্রেনিং, প্রশিক্ষণের সময়সূচি, স্থান ও সুযোগ সম্পর্কে জানুন।">
+  <meta name="theme-color" content="#0d514b">
+  <title>Skill Training Help Zone | Learn Skills, Build Your Future</title>
+  <link rel="icon" href="assets/logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="top-strip">
+    <div class="container top-inner">
+      <span><span class="live-dot"></span> দক্ষতা শেখার সুযোগ খুঁজুন, নিজেকে এগিয়ে নিন</span>
+      <span id="date-time" aria-live="off">তারিখ ও সময় লোড হচ্ছে…</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="Skill Training Help Zone হোম">
+        <img src="assets/logo.jpg" alt="Skill Training Help Zone লোগো">
+        <span><strong>SKILL TRAINING</strong><small>HELP ZONE</small></span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="মেনু খুলুন" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" id="main-nav">
+        <a href="#home" class="active">হোম</a>
+        <a href="#trainings">ট্রেনিং</a>
+        <a href="#notices">নোটিশ</a>
+        <a href="#about">আমাদের সম্পর্কে</a>
+        <a href="#contact" class="nav-contact">যোগাযোগ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-glow glow-one"></div><div class="hero-glow glow-two"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> LEARN • GROW • ACHIEVE</div>
+          <h1>দক্ষতা গড়ুন,<br><span>সম্ভাবনার</span> নতুন দুয়ার খুলুন।</h1>
+          <p class="hero-lead">বাংলাদেশের বিভিন্ন স্থানে চলমান ফ্রি ও পেইড স্কিল ট্রেনিং সম্পর্কে জানুন—কোথায়, কখন এবং কী ধরনের প্রশিক্ষণের সুযোগ রয়েছে, এক জায়গায় খুঁজে নিন।</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#trainings">ট্রেনিং খুঁজুন <span>↗</span></a>
+            <a class="btn btn-outline" href="#about">আমাদের সম্পর্কে</a>
+          </div>
+          <div class="hero-note"><span class="note-icon">✦</span> সঠিক তথ্য জানুন, নিজের পরবর্তী পদক্ষেপ ঠিক করুন।</div>
+        </div>
+        <div class="hero-visual">
+          <div class="visual-orbit orbit-a"></div><div class="visual-orbit orbit-b"></div>
+          <div class="visual-card">
+            <img src="assets/logo.jpg" alt="Skill Training Help Zone-এর লোগো">
+            <div class="visual-caption"><span class="caption-mark">✦</span><span><strong>আপনার স্কিল যাত্রার সঙ্গী</strong><small>Skill Training Help Zone</small></span></div>
+          </div>
+          <div class="float-tag tag-top"><span>✧</span> নতুন কিছু শিখুন</div>
+          <div class="float-tag tag-bottom"><span>✓</span> সুযোগ সম্পর্কে জানুন</div>
+        </div>
+      </div>
+      <div class="hero-bottom"><div class="container hero-bottom-inner"><span>SKILL DEVELOPMENT INFORMATION PLATFORM</span><span>বাংলাদেশ</span></div></div>
+    </section>
+
+    <section class="quick-search section-pad">
+      <div class="container search-panel">
+        <div><span class="section-kicker">EXPLORE OPPORTUNITIES</span><h2>আপনার পছন্দের ট্রেনিং খুঁজুন</h2><p>ক্যাটাগরি বা কীওয়ার্ড লিখে ট্রেনিংয়ের ধরন খুঁজে দেখুন।</p></div>
+        <form id="training-search" class="search-form">
+          <label class="sr-only" for="search-input">ট্রেনিং খুঁজুন</label>
+          <span class="search-icon">⌕</span><input id="search-input" type="search" placeholder="যেমন: কম্পিউটার, গ্রাফিক ডিজাইন…" autocomplete="off">
+          <button type="submit">খুঁজুন</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section-pad training-section" id="trainings">
+      <div class="container">
+        <div class="section-heading">
+          <div><span class="section-kicker">TRAINING DIRECTORY</span><h2>বিভিন্ন ধরনের <em>ট্রেনিং</em></h2><p>বিভিন্ন বিষয়ের প্রশিক্ষণ সম্পর্কে তথ্য এখানে বিভাগ অনুযায়ী সাজানো হবে।</p></div>
+          <a class="text-link" href="#contact">ট্রেনিং সম্পর্কে জানাতে যোগাযোগ করুন <span>↗</span></a>
+        </div>
+        <div class="category-grid" id="category-grid">
+          <article class="category-card" data-search="কম্পিউটার আইসিটি বেসিক অফিস অ্যাপ্লিকেশন">
+            <div class="category-icon mint">▦</div><span class="card-index">01 / DIGITAL</span><h3>কম্পিউটার ও আইসিটি</h3><p>কম্পিউটার বেসিক, অফিস অ্যাপ্লিকেশন ও ডিজিটাল দক্ষতা বিষয়ক প্রশিক্ষণ।</p><span class="card-arrow">↗</span>
+          <a class="more-details" href="https://www.facebook.com/skillstraininghelpzone/" target="_blank" rel="noopener noreferrer">আরও বিস্তারিত <span>↗</span></a>
+          </article>
+          <article class="category-card" data-search="গ্রাফিক ডিজাইন ডিজাইন ক্রিয়েটিভ">
+            <div class="category-icon gold">✳</div><span class="card-index">02 / CREATIVE</span><h3>গ্রাফিক ডিজাইন</h3><p>ভিজ্যুয়াল ডিজাইন ও সৃজনশীল কাজ শেখার প্রশিক্ষণ।</p><span class="card-arrow">↗</span>
+          <a class="more-details" href="https://www.facebook.com/skillstraininghelpzone/" target="_blank" rel="noopener noreferrer">আরও বিস্তারিত <span>↗</span></a>
+          </article>
+          <article class="category-card" data-search="ওয়েব ডিজাইন ওয়েব ডেভেলপমেন্ট প্রোগ্রামিং">
+            <div class="category-icon lavender">⌘</div><span class="card-index">03 / TECHNOLOGY</span><h3>ওয়েব ও প্রোগ্রামিং</h3><p>ওয়েবসাইট তৈরি, কোডিং ও প্রযুক্তিনির্ভর দক্ষতা।</p><span class="card-arrow">↗</span>
+          <a class="more-details" href="https://www.facebook.com/skillstraininghelpzone/" target="_blank" rel="noopener noreferrer">আরও বিস্তারিত <span>↗</span></a>
+          </article>
+          <article class="category-card" data-search="ডিজিটাল মার্কেটিং সোশ্যাল মিডিয়া মার্কেটিং">
+            <div class="category-icon peach">◎</div><span class="card-index">04 / MARKETING</span><h3>ডিজিটাল মার্কেটিং</h3><p>অনলাইন প্রচার, কনটেন্ট ও ডিজিটাল মার্কেটিংয়ের প্রশিক্ষণ।</p><span class="card-arrow">↗</span>
+          <a class="more-details" href="https://www.facebook.com/skillstraininghelpzone/" target="_blank" rel="noopener noreferrer">আরও বিস্তারিত <span>↗</span></a>
+          </article>
+          <article class="category-card" data-search="ফ্রিল্যান্সিং আউটসোর্সিং অনলাইন কাজ">
+            <div class="category-icon blue">↗</div><span class="card-index">05 / CAREER</span><h3>ফ্রিল্যান্সিং ও আউটসোর্সিং</h3><p>অনলাইন কাজের প্রস্তুতি ও প্রয়োজনীয় পেশাগত দক্ষতা।</p><span class="card-arrow">↗</span>
+          <a class="more-details" href="https://www.facebook.com/skillstraininghelpzone/" target="_blank" rel="noopener noreferrer">আরও বিস্তারিত <span>↗</span></a>
+          </article>
+          <article class="category-card" data-search="কারিগরি টেকনিক্যাল ভোকেশনাল প্রশিক্ষণ">
+            <div class="category-icon mint">⚙</div><span class="card-index">06 / TECHNICAL</span><h3>কারিগরি ও ভোকেশনাল</h3><p>হাতে-কলমে কাজ, কারিগরি ও পেশাভিত্তিক প্রশিক্ষণ।</p><span class="card-arrow">↗</span>
+          <a class="more-details" href="https://www.facebook.com/skillstraininghelpzone/" target="_blank" rel="noopener noreferrer">আরও বিস্তারিত <span>↗</span></a>
+          </article>
+          <article class="category-card" data-search="ভাষা ইংরেজি যোগাযোগ দক্ষতা">
+            <div class="category-icon gold">文</div><span class="card-index">07 / COMMUNICATION</span><h3>ভাষা ও যোগাযোগ</h3><p>ভাষা শিক্ষা, উপস্থাপনা ও যোগাযোগ দক্ষতা উন্নয়ন।</p><span class="card-arrow">↗</span>
+          <a class="more-details" href="https://www.facebook.com/skillstraininghelpzone/" target="_blank" rel="noopener noreferrer">আরও বিস্তারিত <span>↗</span></a>
+          </article>
+          <article class="category-card" data-search="উদ্যোক্তা ব্যবসা ব্যবস্থাপনা প্রশিক্ষণ">
+            <div class="category-icon lavender">✧</div><span class="card-index">08 / BUSINESS</span><h3>উদ্যোক্তা ও ব্যবসা</h3><p>উদ্যোক্তা উন্নয়ন, ব্যবসা পরিচালনা ও ব্যবস্থাপনা প্রশিক্ষণ।</p><span class="card-arrow">↗</span>
+          <a class="more-details" href="https://www.facebook.com/skillstraininghelpzone/" target="_blank" rel="noopener noreferrer">আরও বিস্তারিত <span>↗</span></a>
+          </article>
+          <article class="category-card" data-search="entrepreneurship development উদ্যোক্তা উন্নয়ন ব্যবসা">
+            <div class="category-icon mint">✦</div><span class="card-index">09 / BUSINESS</span><h3>Entrepreneurship Development</h3><p>উদ্যোক্তা উন্নয়ন, ব্যবসা শুরু ও পরিচালনার প্রাথমিক দক্ষতা।</p><span class="card-arrow">↗</span>
+            <a class="more-details" href="https://www.facebook.com/skillstraininghelpzone/" target="_blank" rel="noopener noreferrer">আরও বিস্তারিত <span>↗</span></a>
+          </article>
+          <article class="category-card" data-search="japanese language জাপানি ভাষা">
+            <div class="category-icon gold">✦</div><span class="card-index">10 / LANGUAGE</span><h3>Japanese Language</h3><p>জাপানি ভাষা শেখা ও ভাষাগত যোগাযোগ দক্ষতার প্রশিক্ষণ।</p><span class="card-arrow">↗</span>
+            <a class="more-details" href="https://www.facebook.com/skillstraininghelpzone/" target="_blank" rel="noopener noreferrer">আরও বিস্তারিত <span>↗</span></a>
+          </article>
+          <article class="category-card" data-search="competency based assessment methodology দক্ষতাভিত্তিক মূল্যায়ন">
+            <div class="category-icon lavender">✦</div><span class="card-index">11 / ASSESSMENT</span><h3>Competency Based Assessment Methodology</h3><p>দক্ষতাভিত্তিক মূল্যায়ন পদ্ধতি সম্পর্কে প্রশিক্ষণ।</p><span class="card-arrow">↗</span>
+            <a class="more-details" href="https://www.facebook.com/skillstraininghelpzone/" target="_blank" rel="noopener noreferrer">আরও বিস্তারিত <span>↗</span></a>
+          </article>
+          <article class="category-card" data-search="competency based training assessment methodology">
+            <div class="category-icon peach">✦</div><span class="card-index">12 / ASSESSMENT</span><h3>Competency Based Training & Assessment Methodology</h3><p>দক্ষতাভিত্তিক প্রশিক্ষণ ও মূল্যায়ন পদ্ধতি সম্পর্কে প্রশিক্ষণ।</p><span class="card-arrow">↗</span>
+            <a class="more-details" href="https://www.facebook.com/skillstraininghelpzone/" target="_blank" rel="noopener noreferrer">আরও বিস্তারিত <span>↗</span></a>
+          </article>
+          <article class="category-card" data-search="english for work কর্মক্ষেত্রের ইংরেজি">
+            <div class="category-icon blue">✦</div><span class="card-index">13 / LANGUAGE</span><h3>English for Work</h3><p>কর্মক্ষেত্রে ব্যবহারযোগ্য ইংরেজি ভাষা ও যোগাযোগ দক্ষতা।</p><span class="card-arrow">↗</span>
+            <a class="more-details" href="https://www.facebook.com/skillstraininghelpzone/" target="_blank" rel="noopener noreferrer">আরও বিস্তারিত <span>↗</span></a>
+          </article>
+          <article class="category-card" data-search="ai in immersive technology artificial intelligence">
+            <div class="category-icon mint">✦</div><span class="card-index">14 / TECHNOLOGY</span><h3>AI in Immersive Technology</h3><p>ইমারসিভ প্রযুক্তিতে কৃত্রিম বুদ্ধিমত্তার ব্যবহার সম্পর্কে পরিচিতি।</p><span class="card-arrow">↗</span>
+            <a class="more-details" href="https://www.facebook.com/skillstraininghelpzone/" target="_blank" rel="noopener noreferrer">আরও বিস্তারিত <span>↗</span></a>
+          </article>
+          <article class="category-card" data-search="project proposal preparation প্রকল্প প্রস্তাবনা">
+            <div class="category-icon gold">✦</div><span class="card-index">15 / BUSINESS</span><h3>Project Proposal Preparation</h3><p>প্রকল্প প্রস্তাবনা তৈরি ও উপস্থাপনার দক্ষতা।</p><span class="card-arrow">↗</span>
+            <a class="more-details" href="https://www.facebook.com/skillstraininghelpzone/" target="_blank" rel="noopener noreferrer">আরও বিস্তারিত <span>↗</span></a>
+          </article>
+          <article class="category-card" data-search="retail sales operations খুচরা বিক্রয়">
+            <div class="category-icon lavender">✦</div><span class="card-index">16 / RETAIL</span><h3>Retail Sales Operations</h3><p>খুচরা বিক্রয় কার্যক্রম ও গ্রাহকসেবা বিষয়ক প্রশিক্ষণ।</p><span class="card-arrow">↗</span>
+            <a class="more-details" href="https://www.facebook.com/skillstraininghelpzone/" target="_blank" rel="noopener noreferrer">আরও বিস্তারিত <span>↗</span></a>
+          </article>
+          <article class="category-card" data-search="creative business content writing freelancing কনটেন্ট রাইটিং">
+            <div class="category-icon peach">✦</div><span class="card-index">17 / CREATIVE</span><h3>Creative and Business Content Writing for Freelancing</h3><p>ফ্রিল্যান্সিংয়ের জন্য সৃজনশীল ও ব্যবসায়িক কনটেন্ট লেখার প্রশিক্ষণ।</p><span class="card-arrow">↗</span>
+            <a class="more-details" href="https://www.facebook.com/skillstraininghelpzone/" target="_blank" rel="noopener noreferrer">আরও বিস্তারিত <span>↗</span></a>
+          </article>
+          <article class="category-card" data-search="masonry রাজমিস্ত্রি গাঁথুনি">
+            <div class="category-icon blue">✦</div><span class="card-index">18 / CONSTRUCTION</span><h3>Masonry (রাজমিস্ত্রি)</h3><p>ইটের গাঁথুনি, দেয়াল নির্মাণ ও সংশ্লিষ্ট নির্মাণকাজের প্রশিক্ষণ।</p><span class="card-arrow">↗</span>
+            <a class="more-details" href="https://www.facebook.com/skillstraininghelpzone/" target="_blank" rel="noopener noreferrer">আরও বিস্তারিত <span>↗</span></a>
+          </article>
+          <article class="category-card" data-search="plumbing প্লাম্বিং পাইপলাইন">
+            <div class="category-icon mint">✦</div><span class="card-index">19 / CONSTRUCTION</span><h3>Plumbing (প্লাম্বিং)</h3><p>পাইপলাইন স্থাপন, পানি সরবরাহ ও স্যানিটারি ফিটিংসের প্রশিক্ষণ।</p><span class="card-arrow">↗</span>
+            <a class="more-details" href="https://www.facebook.com/skillstraininghelpzone/" target="_blank" rel="noopener noreferrer">আরও বিস্তারিত <span>↗</span></a>
+          </article>
+          <article class="category-card" data-search="rod binding রড বাইন্ডিং রড">
+            <div class="category-icon gold">✦</div><span class="card-index">20 / CONSTRUCTION</span><h3>Rod Binding (রড বাইন্ডিং)</h3><p>রড কাটা, বাঁকানো ও বাঁধাইয়ের প্রাথমিক কাজের প্রশিক্ষণ।</p><span class="card-arrow">↗</span>
+            <a class="more-details" href="https://www.facebook.com/skillstraininghelpzone/" target="_blank" rel="noopener noreferrer">আরও বিস্তারিত <span>↗</span></a>
+          </article>
+          <article class="category-card" data-search="tiles installation টাইলস">
+            <div class="category-icon lavender">✦</div><span class="card-index">21 / CONSTRUCTION</span><h3>Tiles Installation (টাইলস)</h3><p>মেঝে ও দেয়ালে টাইলস বসানো এবং ফিনিশিংয়ের প্রশিক্ষণ।</p><span class="card-arrow">↗</span>
+            <a class="more-details" href="https://www.facebook.com/skillstraininghelpzone/" target="_blank" rel="noopener noreferrer">আরও বিস্তারিত <span>↗</span></a>
+          </article>
+          <article class="category-card" data-search="shuttering শাটারিং formwork">
+            <div class="category-icon peach">✦</div><span class="card-index">22 / CONSTRUCTION</span><h3>Shuttering (শাটারিং)</h3><p>কংক্রিট ঢালাইয়ের আগে শাটারিং/ফর্মওয়ার্ক প্রস্তুতের প্রশিক্ষণ।</p><span class="card-arrow">↗</span>
+            <a class="more-details" href="https://www.facebook.com/skillstraininghelpzone/" target="_blank" rel="noopener noreferrer">আরও বিস্তারিত <span>↗</span></a>
+          </article>
+          <article class="category-card" data-search="carpentry carpenter কার্পেন্টার কাঠমিস্ত্রি">
+            <div class="category-icon blue">✦</div><span class="card-index">23 / CONSTRUCTION</span><h3>Carpentry (কার্পেন্টার)</h3><p>কাঠের কাজ, মাপ নেওয়া, কাটা ও জোড়া লাগানোর প্রশিক্ষণ।</p><span class="card-arrow">↗</span>
+            <a class="more-details" href="https://www.facebook.com/skillstraininghelpzone/" target="_blank" rel="noopener noreferrer">আরও বিস্তারিত <span>↗</span></a>
+          </article>
+          <article class="category-card" data-search="painting পেইন্টিং রং">
+            <div class="category-icon mint">✦</div><span class="card-index">24 / CONSTRUCTION</span><h3>Painting (পেইন্টিং)</h3><p>ভবন ও বিভিন্ন পৃষ্ঠে রং করা এবং ফিনিশিংয়ের প্রশিক্ষণ।</p><span class="card-arrow">↗</span>
+            <a class="more-details" href="https://www.facebook.com/skillstraininghelpzone/" target="_blank" rel="noopener noreferrer">আরও বিস্তারিত <span>↗</span></a>
+          </article>
+          <article class="category-card" data-search="welding ওয়েল্ডিং">
+            <div class="category-icon gold">✦</div><span class="card-index">25 / TECHNICAL</span><h3>Welding (ওয়েল্ডিং)</h3><p>ধাতু জোড়া লাগানো ও ওয়েল্ডিংয়ের প্রাথমিক দক্ষতা।</p><span class="card-arrow">↗</span>
+            <a class="more-details" href="https://www.facebook.com/skillstraininghelpzone/" target="_blank" rel="noopener noreferrer">আরও বিস্তারিত <span>↗</span></a>
+          </article>
+          <article class="category-card" data-search="electrical ইলেকট্রিক্যাল ইলেকট্রিক">
+            <div class="category-icon lavender">✦</div><span class="card-index">26 / TECHNICAL</span><h3>Electrical (ইলেকট্রিক্যাল)</h3><p>বৈদ্যুতিক সংযোগ, ইনস্টলেশন ও নিরাপদ কাজের মৌলিক প্রশিক্ষণ।</p><span class="card-arrow">↗</span>
+            <a class="more-details" href="https://www.facebook.com/skillstraininghelpzone/" target="_blank" rel="noopener noreferrer">আরও বিস্তারিত <span>↗</span></a>
+          </article>
+        </div>
+        <p class="search-empty" id="search-empty" hidden>এই শব্দের সঙ্গে মেলে এমন বিভাগ পাওয়া যায়নি। অন্য শব্দ দিয়ে চেষ্টা করুন।</p>
+        <p class="small-disclaimer">এগুলো প্রশিক্ষণের সম্ভাব্য বিভাগ—নির্দিষ্ট কোর্স, আসন, ফি ও সময়সূচি আয়োজকের নিশ্চিত তথ্য পাওয়ার পর প্রকাশ করা হবে।</p>
+      </div>
+    </section>
+
+    <section class="notice-section section-pad" id="notices">
+      <div class="container notice-layout">
+        <div class="notice-intro"><span class="section-kicker light-kicker">LATEST UPDATES</span><h2>ট্রেনিংয়ের খবর<br><em>এক নজরে</em></h2><p>নতুন প্রশিক্ষণ, আবেদন, সময়সূচি ও ভেন্যুর তথ্য এখানে প্রকাশ করা হবে।</p><a class="btn btn-light" href="#contact">তথ্য পাঠান <span>↗</span></a></div>
+        <div class="notice-board">
+          <div class="notice-board-head"><span class="notice-pin"></span><strong>সাম্প্রতিক নোটিশ</strong><span class="board-label">NOTICE BOARD</span></div>
+          <div class="notice-empty"><div class="empty-icon">▤</div><h3>নতুন নোটিশ শিগগিরই আসছে</h3><p>নিশ্চিত প্রশিক্ষণ সংক্রান্ত তথ্য পাওয়া গেলে এখানে তারিখ, স্থান, আয়োজক ও যোগাযোগের বিবরণসহ প্রকাশ করা হবে।</p></div>
+          <div class="notice-foot"><span>তথ্য যাচাই করে প্রকাশ করা হবে</span><span>STHZ / UPDATES</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-art"><div class="about-logo-wrap"><img src="assets/logo.jpg" alt="Skill Training Help Zone লোগো"></div><div class="about-stamp">LEARN<br>WITH<br>PURPOSE</div></div>
+        <div class="about-copy"><span class="section-kicker">WHO WE ARE</span><h2>শেখার সুযোগকে<br><em>পৌঁছে দিতে চাই</em> সবার কাছে।</h2>
+          <p>Skill Training Help Zone একটি তথ্যভিত্তিক উদ্যোগ। বিভিন্ন ধরনের স্কিল ট্রেনিং—ফ্রি ও পেইড—সম্পর্কে মানুষকে অবগত করা আমাদের লক্ষ্য। কোথায় প্রশিক্ষণ হচ্ছে, কখন শুরু হবে, কী শেখানো হবে এবং কীভাবে যোগাযোগ বা আবেদন করতে হবে—এসব তথ্য সহজভাবে তুলে ধরতে চাই।</p>
+          <p>বাংলাদেশে বিভিন্ন প্রতিষ্ঠান ও আয়োজকের পরিচালিত প্রশিক্ষণের সুযোগ সম্পর্কে তথ্য এক জায়গায় খুঁজে পেতে এই প্ল্যাটফর্ম সহায়তা করবে।</p>
+          <div class="about-values"><div><strong>তথ্য</strong><span>সহজভাবে উপস্থাপন</span></div><div><strong>সুযোগ</strong><span>খুঁজে পেতে সহায়তা</span></div><div><strong>দক্ষতা</strong><span>শেখার অনুপ্রেরণা</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <div class="container cta-inner"><div><span class="section-kicker light-kicker">HAVE TRAINING INFORMATION?</span><h2>আপনার জানা কোনো ট্রেনিংয়ের তথ্য<br>সবার সঙ্গে শেয়ার করুন।</h2><p>প্রশিক্ষণের নাম, আয়োজক, স্থান, তারিখ ও যোগাযোগের তথ্য আমাদের জানান।</p></div><a class="btn btn-primary cta-button" href="tel:01309153187">যোগাযোগ করুন <span>↗</span></a>
+        <a class="btn btn-light facebook-cta" href="https://www.facebook.com/skillstraininghelpzone/" target="_blank" rel="noopener noreferrer">Facebook-এ বিস্তারিত জানুন ↗</a></div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="container footer-grid">
+      <div class="footer-brand"><a class="brand brand-footer" href="#home"><img src="assets/logo.jpg" alt=""><span><strong>SKILL TRAINING</strong><small>HELP ZONE</small></span></a><p>দক্ষতা উন্নয়নের প্রশিক্ষণ সম্পর্কে জানার একটি তথ্যভিত্তিক প্ল্যাটফর্ম।</p></div>
+      <div class="footer-col"><h3>দ্রুত লিংক</h3><a href="#home">হোম</a><a href="#trainings">ট্রেনিং বিভাগ</a><a href="#notices">নোটিশ বোর্ড</a><a href="#about">আমাদের সম্পর্কে</a></div>
+      <div class="footer-col"><h3>যোগাযোগ</h3><a href="tel:01309153187">ফোন: 01309153187</a><span>ঠিকানা: আক্রান, বিরুলিয়া, সাভার রোড, ঢাকা</span><a class="facebook-contact-link" href="https://www.facebook.com/skillstraininghelpzone/" target="_blank" rel="noopener noreferrer">Facebook Page-এ মেসেজ দিন ↗</a>
+      <a href="https://www.youtube.com/@STHZ-z9o" target="_blank" rel="noopener noreferrer">YouTube Channel</a></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="year"></span> Skill Training Help Zone. সর্বস্বত্ব সংরক্ষিত।</span><a href="#home">উপরে ফিরে যান ↑</a></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
